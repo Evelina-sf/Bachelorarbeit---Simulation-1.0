@@ -1,0 +1,24 @@
+Parameter;Einheit;Verwendeter Wert;Quelle;Seite/Abschnitt;Begründung/Umrechnung
+Pakete je Liefertag;Pakete/Tag;160;BPEX (2025);Quellenangabe zum Sendungsvolumen je Transporter;Feste Modellgröße je Liefertag
+Arbeitszeit;h/Tag;8;Modellannahme;Eigene Festlegung;Kostenbasis, keine Tourbegrenzung
+Erfolglose Erstzustellung;%;35–50;Heinemann (2026);S. 149;Einziger stochastischer Faktor, Gleichverteilung
+Paketstationsanteil Mischkonzept;%;50;Modellannahme;Szenariendefinition;80 Haustür- und 80 Paketstationspakete
+Schließfächer je Paketstation;Schließfächer;68;DHL Paket GmbH (2019);S. 2;Ein Fach je Empfänger
+Pakete je Paketstation und Tag;Pakete/Station/Tag;14;BPEX (2026);S. 16–17;Eigene Berechnung aus B2C-Anteil, Stationsanteil, Stationsanzahl und Arbeitstagen
+Arbeitstage NRW;Tage/Jahr;302;Eigene Berechnung;Kalender-/Arbeitstageannahme;Zur Herleitung der Pakete je Station und Tag
+Personalkosten;€/h;17,50;Deutsche Post AG (2026);Tariflohn Zusteller Bochum;8 Stunden je Liefertag
+Fahrzeugbereitstellung;€/h;2,25;Brabänder (2020);S. 38;8 Stunden je Liefertag
+Dieselpreis netto;€/l;1,35;European Commission (2026);Weekly Oil Bulletin, Jahresdurchschnitt 2025;1,61 €/l brutto abzüglich 19 % MwSt.
+Dieselverbrauch;l/100 km;10;BPEX (2025);Wertebereich 9,5–11 l/100 km;Modellwert innerhalb des Quellenbereichs
+Fahrzeug-km Haustür;km/Paket;0,93;Hovi & Bø (2024);S. 5;Näherungswert je Paket
+Fahrzeug-km Paketstation;km/Paket;0,60;Hovi & Bø (2024);S. 5;Näherungswert je Paket
+Zusatz-km Fehlversuch;km/Fehlversuch;1,86;Eigene Berechnung auf Basis Hovi & Bø (2024);S. 5;2 × 0,93 km
+CO2e Haustür erfolgreich;g/Paket;565;BPEX (2025);S. 31;TTW-Sendungswert
+CO2e Paketstation;g/Paket;550;BPEX (2025);S. 31;TTW-Sendungswert, ohne Empfängerweg
+CO2e Haustür mit Zweitversuch;g/Paket;660;BPEX (2025);S. 31;Gesamtwert je betroffener Sendung, kein zusätzlicher Aufschlag auf 565 g
+Diesel-Emissionsfaktor;g CO2e/l;2540;BPEX (2025);S. 26;Dokumentierter TTW-Faktor; getrennt von sendungsbezogenen Emissionswerten
+Zusätzlicher Empfängerweg;km (hin und zurück);1,52;Gotsch et al. (2023);S. 25;Standardwert, im Frontend veränderbar
+Pkw-Emissionen;g CO2e/Personen-km;162;Gotsch et al. (2023);S. 15;Empfängerweg
+ÖPNV-Emissionen;g CO2e/Personen-km;46;Gotsch et al. (2023);S. 15;Empfängerweg
+Fahrrad-Emissionen;g CO2e/Personen-km;0;Gutenschwager et al. (2024);S. 11;Direkte betriebliche Emissionen im Modell
+Fußweg-Emissionen;g CO2e/Personen-km;0;Gutenschwager et al. (2024);S. 11;Direkte betriebliche Emissionen im Modell
